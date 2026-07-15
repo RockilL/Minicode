@@ -1,6 +1,6 @@
 # Mini Claude Code
 
-这是一个教学版 coding-agent harness：目标不是复刻 Claude Code 的专有源码，而是把这类工具的核心骨架做小、做清楚、做得能运行。
+这是coding-agent harness：目标不是复刻 Claude Code 的专有源码，而是把这类工具的核心骨架做小、做清楚、做得能运行。
 
 它包含这些关键部件：
 
